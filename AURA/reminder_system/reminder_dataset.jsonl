@@ -1,0 +1,107 @@
+{"input": "Remind me to submit the assignment tomorrow at 5 PM", "output": {"what": "submit the assignment", "when": "tomorrow", "time": "5 PM"}}
+{"input": "At 5 PM remind me to submit the assignment", "output": {"what": "submit the assignment", "when": "today", "time": "5 PM"}}
+{"input": "Remind me to call my mom at 6am", "output": {"what": "call your mom", "when": "today", "time": "6am"}}
+{"input": "I need to call my dad ,tomorrow morning", "output": {"what": "call your dad", "when": "tomorrow morning"}}
+{"input": "I have a meeting at 4pm tomorrow", "output": {"what": "meeting", "when": "tomorrow", "time": "4pm"}}
+{"input": "I have a meeting at 8pm tonight", "output": {"what": "meeting", "when": "tonight", "time": "8pm"}}
+{"input": "I have a meeting at 4pm the next day", "output": {"what": "meeting", "when": "the next day", "time": "4pm"}}
+{"input": "I have a meeting at 7pm on the day after tomorrow", "output": {"what": "meeting", "when": "the day after tomorrow", "time": "7pm"}}
+{"input": "I need to buy groceries during this weekend", "output": {"what": "buy groceries", "when": "this weekend"}}
+{"input": "I need to get a suit stitched this friday", "output": {"what": "suit stitched", "when": "this friday"}}
+{"input": "I need to buy snacks for my guests after I come back from work", "output": {"what": "buy snacks for guests", "when": "after work"}}
+{"input": "I have to submit an assignment at 6pm today", "output": {"what": "submit an assignment", "when": "today", "time": "6pm"}}
+{"input": "By today,I need to submit my project report", "output": {"what": "submit my project report", "when": "today"}}
+{"input": "By tomorrow,I need to complete my project presentation", "output": {"what": "complete my project presentation", "when": "tomorrow"}}
+{"input": "I need to get my scooter serviced tomorrow at 10am", "output": {"what": "get scooter serviced", "when": "tomorrow", "time": "10am"}}
+{"input": "I have a dentist's appointment on 15th August", "output": {"what": "dentist's appointment", "when": "15th august"}}
+{"input": "I have booked a seat in the cinemas on 10th september,please remind me about the film", "output": {"what": "film", "when": "10th september"}}
+{"input": "Remind me to pay the electricity bill on the 5th of next month", "output": {"what": "pay the electricity bill", "when": "5th of next month"}}
+{"input": "I need to water the plants every evening at 6:30pm", "output": {"what": "water the plants", "when": "every evening", "time": "6:30pm"}}
+{"input": "Set a reminder to take my medicine at 9am", "output": {"what": "take my medicine", "time": "9am"}}
+{"input": "Please remind me to back up my laptop files this sunday", "output": {"what": "back up my laptop files", "when": "this sunday"}}
+{"input": "I have a flight to catch at 5:45am on 24th December", "output": {"what": "flight to catch", "when": "24th december", "time": "5:45am"}}
+{"input": "Remind me to pick up dry cleaning on wednesday afternoon", "output": {"what": "pick up dry cleaning", "when": "wednesday afternoon"}}
+{"input": "I need to renew my gym membership before next monday", "output": {"what": "renew my gym membership", "when": "before next monday"}}
+{"input": "Don't let me forget to send the invoice at 2pm", "output": {"what": "send the invoice", "time": "2pm"}}
+{"input": "Remind me to book train tickets next week", "output": {"what": "book train tickets", "when": "next week"}}
+{"input": "I have an online quiz at 8:30pm tomorrow", "output": {"what": "online quiz", "when": "tomorrow", "time": "8:30pm"}}
+{"input": "Please remind me to clean my room this saturday morning", "output": {"what": "clean my room", "when": "this saturday morning"}}
+{"input": "I need to return the library books by thursday", "output": {"what": "return the library books", "when": "by thursday"}}
+{"input": "Remind me to call the bank at 11:15am today", "output": {"what": "call the bank", "when": "today", "time": "11:15am"}}
+{"input": "I have a wedding anniversary on 2nd February", "output": {"what": "wedding anniversary", "when": "2nd february"}}
+{"input": "Set a reminder to charge the power bank tonight", "output": {"what": "charge the power bank", "when": "tonight"}}
+{"input": "Remind me to review pull requests at 3pm on friday", "output": {"what": "review pull requests", "when": "friday", "time": "3pm"}}
+{"input": "I need to buy a birthday gift for my cousin next weekend", "output": {"what": "buy a birthday gift for my cousin", "when": "next weekend"}}
+{"input": "Please remind me to stretch at 7:30am", "output": {"what": "stretch", "time": "7:30am"}}
+{"input": "I have a lab viva on 18th November at 10:30am", "output": {"what": "lab viva", "when": "18th november", "time": "10:30am"}}
+{"input": "Remind me to order medicines before 9pm tonight", "output": {"what": "order medicines", "when": "tonight", "time": "9pm"}}
+{"input": "I need to get my passport photo clicked this week", "output": {"what": "get my passport photo clicked", "when": "this week"}}
+{"input": "Alert me to join the study call at 9:45pm", "output": {"what": "join the study call", "time": "9:45pm"}}
+{"input": "Remind me to wash the car on sunday morning", "output": {"what": "wash the car", "when": "sunday morning"}}
+{"input": "I have a haircut appointment at 4:30pm on tuesday", "output": {"what": "haircut appointment", "when": "tuesday", "time": "4:30pm"}}
+{"input": "Please remind me to email the professor tomorrow morning", "output": {"what": "email the professor", "when": "tomorrow morning"}}
+{"input": "I need to refill my water bottle every two hours", "output": {"what": "refill my water bottle", "when": "every two hours"}}
+{"input": "Remind me to check exam results on 30th June", "output": {"what": "check exam results", "when": "30th june"}}
+{"input": "Set a reminder to take out the trash at 8am tomorrow", "output": {"what": "take out the trash", "when": "tomorrow", "time": "8am"}}
+{"input": "I have a team dinner at 8:15pm on friday night", "output": {"what": "team dinner", "when": "friday night", "time": "8:15pm"}}
+{"input": "Remind me to update my resume this weekend", "output": {"what": "update my resume", "when": "this weekend"}}
+{"input": "I need to pick up my parcel at 1:30pm today", "output": {"what": "pick up my parcel", "when": "today", "time": "1:30pm"}}
+{"input": "Please remind me to call the electrician tomorrow afternoon", "output": {"what": "call the electrician", "when": "tomorrow afternoon"}}
+{"input": "I have a seminar presentation on 12th October at 2:15pm", "output": {"what": "seminar presentation", "when": "12th october", "time": "2:15pm"}}
+{"input": "Remind me to lock the balcony door before bed", "output": {"what": "lock the balcony door", "when": "before bed"}}
+{"input": "I need to pay credit card bill by the 15th of this month", "output": {"what": "pay credit card bill", "when": "15th of this month"}}
+{"input": "Set a reminder for a morning walk at 6:15am tomorrow", "output": {"what": "morning walk", "when": "tomorrow", "time": "6:15am"}}
+{"input": "Remind me to buy fruits on my way home today", "output": {"what": "buy fruits", "when": "today"}}
+{"input": "I have a project demo at 11am on monday", "output": {"what": "project demo", "when": "monday", "time": "11am"}}
+{"input": "Please remind me to back up photos this month", "output": {"what": "back up photos", "when": "this month"}}
+{"input": "I need to schedule an eye checkup next month", "output": {"what": "schedule an eye checkup", "when": "next month"}}
+{"input": "Remind me to read two chapters at 10pm tonight", "output": {"what": "read two chapters", "when": "tonight", "time": "10pm"}}
+{"input": "I have a coding test on 5th March at 3:45pm", "output": {"what": "coding test", "when": "5th march", "time": "3:45pm"}}
+{"input": "Alert me to drink coffee at 4:15pm", "output": {"what": "drink coffee", "time": "4:15pm"}}
+{"input": "Remind me to pack my bag tonight before sleeping", "output": {"what": "pack my bag", "when": "tonight"}}
+{"input": "I need to submit tax documents by 31st July", "output": {"what": "submit tax documents", "when": "31st july"}}
+{"input": "Please remind me to water the indoor plants on wednesday", "output": {"what": "water the indoor plants", "when": "wednesday"}}
+{"input": "I have a meetup at 5:30pm on saturday", "output": {"what": "meetup", "when": "saturday", "time": "5:30pm"}}
+{"input": "Remind me to check the oven in 20 minutes", "output": {"what": "check the oven", "when": "in 20 minutes"}}
+{"input": "I need to buy notebooks before college reopens", "output": {"what": "buy notebooks", "when": "before college reopens"}}
+{"input": "Set a reminder to call grandma on sunday evening at 6pm", "output": {"what": "call grandma", "when": "sunday evening", "time": "6pm"}}
+{"input": "Remind me to export the analytics report at 4:50pm today", "output": {"what": "export the analytics report", "when": "today", "time": "4:50pm"}}
+{"input": "I have a concert ticket for 21st April at 7:30pm", "output": {"what": "concert ticket", "when": "21st april", "time": "7:30pm"}}
+{"input": "Please remind me to organize my desk this evening", "output": {"what": "organize my desk", "when": "this evening"}}
+{"input": "I need to get my car washed next saturday", "output": {"what": "get my car washed", "when": "next saturday"}}
+{"input": "Remind me to take a break at 12:45pm", "output": {"what": "take a break", "time": "12:45pm"}}
+{"input": "I have an internship interview on 9th January at 10:15am", "output": {"what": "internship interview", "when": "9th january", "time": "10:15am"}}
+{"input": "Don't forget to wish Rohan happy birthday tomorrow", "output": {"what": "wish Rohan happy birthday", "when": "tomorrow"}}
+{"input": "Remind me to check git commits after lunch", "output": {"what": "check git commits", "when": "after lunch"}}
+{"input": "I need to renew domain name on 14th May", "output": {"what": "renew domain name", "when": "14th may"}}
+{"input": "Please remind me to practice speaking at 7pm tomorrow", "output": {"what": "practice speaking", "when": "tomorrow", "time": "7pm"}}
+{"input": "I have a dental cleaning at 9:20am on thursday", "output": {"what": "dental cleaning", "when": "thursday", "time": "9:20am"}}
+{"input": "Remind me to defrost chicken in the morning", "output": {"what": "defrost chicken", "when": "in the morning"}}
+{"input": "I need to buy a charger cable this afternoon", "output": {"what": "buy a charger cable", "when": "this afternoon"}}
+{"input": "Set a reminder to upload lecture notes at 8:40pm", "output": {"what": "upload lecture notes", "time": "8:40pm"}}
+{"input": "Remind me to visit the post office on monday morning", "output": {"what": "visit the post office", "when": "monday morning"}}
+{"input": "I have a conference call on 27th August at 1:10pm", "output": {"what": "conference call", "when": "27th august", "time": "1:10pm"}}
+{"input": "Please remind me to journal before going to sleep", "output": {"what": "journal", "when": "before going to sleep"}}
+{"input": "I need to get a haircut before the event", "output": {"what": "get a haircut", "when": "before the event"}}
+{"input": "Remind me to check flight prices tonight at 9:15pm", "output": {"what": "check flight prices", "when": "tonight", "time": "9:15pm"}}
+{"input": "I have a workshop registration deadline on 3rd October", "output": {"what": "workshop registration deadline", "when": "3rd october"}}
+{"input": "Set a reminder to meditate at 6:45am", "output": {"what": "meditate", "time": "6:45am"}}
+{"input": "Remind me to return the borrowed book tomorrow evening", "output": {"what": "return the borrowed book", "when": "tomorrow evening"}}
+{"input": "I need to buy bread and milk before 8pm today", "output": {"what": "buy bread and milk", "when": "today", "time": "8pm"}}
+{"input": "Please remind me to test the backup script on friday at 11:30am", "output": {"what": "test the backup script", "when": "friday", "time": "11:30am"}}
+{"input": "I have a family gathering on 25th December", "output": {"what": "family gathering", "when": "25th december"}}
+{"input": "Remind me to clean the fridge this sunday afternoon", "output": {"what": "clean the fridge", "when": "this sunday afternoon"}}
+{"input": "I need to send meeting notes by 5:15pm today", "output": {"what": "send meeting notes", "when": "today", "time": "5:15pm"}}
+{"input": "Alert me to check the washing machine in 30 minutes", "output": {"what": "check the washing machine", "when": "in 30 minutes"}}
+{"input": "Remind me to buy winter socks next week", "output": {"what": "buy winter socks", "when": "next week"}}
+{"input": "I have a doctor follow-up on 19th June at 3:20pm", "output": {"what": "doctor follow-up", "when": "19th june", "time": "3:20pm"}}
+{"input": "Please remind me to call the plumber tomorrow at 9:50am", "output": {"what": "call the plumber", "when": "tomorrow", "time": "9:50am"}}
+{"input": "I need to finish reading the article on my commute", "output": {"what": "finish reading the article", "when": "on my commute"}}
+{"input": "Set a reminder to water the terrace garden at 5:05pm", "output": {"what": "water the terrace garden", "time": "5:05pm"}}
+{"input": "Remind me to pay water bill before next friday", "output": {"what": "pay water bill", "when": "before next friday"}}
+{"input": "I have a project review on 8th April at 2:50pm", "output": {"what": "project review", "when": "8th april", "time": "2:50pm"}}
+{"input": "Please remind me to turn off the router tonight", "output": {"what": "turn off the router", "when": "tonight"}}
+{"input": "I need to buy stationery tomorrow morning", "output": {"what": "buy stationery", "when": "tomorrow morning"}}
+{"input": "Remind me to check email at 10:10am today", "output": {"what": "check email", "when": "today", "time": "10:10am"}}
+{"input": "I have a holiday trip starting on 28th December", "output": {"what": "holiday trip", "when": "28th december"}}
+{"input": "Set a reminder to stretch my legs every hour", "output": {"what": "stretch my legs", "when": "every hour"}}
